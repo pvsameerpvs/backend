@@ -1,0 +1,6 @@
+node_modules
+.env
+.env copy
+uploads
+temp_packages.json
+package-lock.json
